@@ -1,0 +1,39 @@
+{
+  "run": {
+    "id": "run_2026_03_08_001",
+    "sessionId": "session_local_001",
+    "agentName": "codex",
+    "workflowName": "tool-log-demo",
+    "source": "local-cli",
+    "status": "success",
+    "startedAt": "2026-03-08T21:15:00.000Z",
+    "endedAt": "2026-03-08T21:15:32.000Z",
+    "triggerText": "create a service that can be used in agentic workflows to log all agentic tool calls",
+    "inputPreview": "single-user prototype",
+    "metadata": {
+      "model": "gpt-5-codex"
+    }
+  },
+  "toolCalls": [
+    {
+      "id": "call_001",
+      "sequence": 0,
+      "toolName": "exec_command",
+      "toolKind": "terminal",
+      "status": "success",
+      "startedAt": "2026-03-08T21:15:01.000Z",
+      "endedAt": "2026-03-08T21:15:03.000Z",
+      "latencyMs": 2000,
+      "input": {
+        "cmd": "ls -la"
+      },
+      "output": {
+        "stdout": "..."
+      },
+      "metadata": {
+        "sandbox": "workspace-write"
+      },
+      "tags": ["shell", "read-only"]
+    }
+  ]
+}

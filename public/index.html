@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tool Log</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="layout">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Agent telemetry</p>
+          <div class="hero-title-row">
+            <h1>Tool Log</h1>
+            <p class="lede">Runs, tool calls, and session behavior.</p>
+          </div>
+        </div>
+      </header>
+      <div class="content-grid">
+        <section class="panel runs-panel">
+          <div class="panel-head">
+            <div>
+              <h2>Runs</h2>
+              <p>Scan sessions in a dense table, then drill into a single run.</p>
+            </div>
+            <div class="runs-panel-actions">
+              <div class="stats stats-inline" id="summary"></div>
+              <button id="refreshButton" type="button">Refresh</button>
+            </div>
+          </div>
+          <div class="runs" id="runs"></div>
+        </section>
+
+        <section class="panel detail-panel">
+          <div class="panel-head">
+            <h2>Run Details</h2>
+            <div id="detailTitle" class="detail-title">Select a run</div>
+          </div>
+          <div id="detail" class="detail empty">No run selected.</div>
+        </section>
+      </div>
+    </main>
+
+    <template id="toolCallTemplate">
+      <article class="timeline-item">
+        <div class="timeline-rail">
+          <span class="timeline-seq"></span>
+          <span class="timeline-time"></span>
+        </div>
+        <div class="tool-call">
+          <div class="tool-header">
+            <div class="tool-title-wrap">
+              <span class="tool-badge"></span>
+              <span class="tool-phase"></span>
+            </div>
+          </div>
+          <strong class="tool-headline"></strong>
+          <div class="tool-summary"></div>
+          <div class="tool-meta"></div>
+          <div class="tool-chips"></div>
+          <div class="tool-preview"></div>
+          <details>
+            <summary>Payload</summary>
+            <pre class="tool-payload"></pre>
+          </details>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
